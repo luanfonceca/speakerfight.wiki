@@ -25,7 +25,7 @@ This just work on the `Approved talks` area for now. Just drag the talks or the 
 ![Sort Talks](http://g.recordit.co/leSY8U9M8q.gif)
 
 ## Embedded code
-After Sorting, Adding, Removing everything you can now just get an HTML code and put on your site and that's it, the Grade of Talks in in there, any change you make on the future you be on you site in the next reload of page:
+After Sorting, Adding, Removing everything you can now just get an HTML code, put on your site and that's it, the Grade of Talks is in there, any change you make on the future will be on you site in the next reload of page:
 
 ![Embedded site process](http://g.recordit.co/g6qSqr4Gq1.gif)
 

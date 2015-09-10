@@ -30,6 +30,6 @@ After Sorting, Adding, Removing everything you can now just get an HTML code and
 ![Embedded site process](http://g.recordit.co/g6qSqr4Gq1.gif)
 
 ## Raw API
-If you want a custom layout, you can get or Json API and grab everything you need:
+If you want a custom layout, you can get our Json API and grab everything you need:
 
 ![Raw API](http://g.recordit.co/gFVqXdMkcJ.gif)
